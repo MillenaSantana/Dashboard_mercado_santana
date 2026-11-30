@@ -40,7 +40,7 @@ O projeto utiliza uma base de dados demonstrativa, simulando as operações come
 
 A página de vendas apresenta uma visão geral do desempenho comercial do mercado.
 
-![Dashboard de Vendas](Vendas.png)
+![Dashboard de Vendas](Imagens/Vendas.png)
 
 ### Principais indicadores
 
@@ -61,7 +61,7 @@ A página de vendas apresenta uma visão geral do desempenho comercial do mercad
 
 A página de estoque foi desenvolvida para auxiliar no acompanhamento das mercadorias e no planejamento de reposição.
 
-![Dashboard de Estoque](Estoque.png)
+![Dashboard de Estoque](Imagens/Estoque.png)
 
 ### Principais indicadores
 
@@ -94,7 +94,7 @@ O projeto utiliza um banco de dados relacional composto por oito tabelas:
 
 Os relacionamentos foram configurados no Power BI utilizando chaves primárias e estrangeiras, com cardinalidade de um para muitos (1:N).
 
-![Modelo Relacional](modelo-relacional.png)
+![Modelo Relacional](Imagens/modelo-relacional.png)
 
 ## ⚙️ Etapas de desenvolvimento
 
