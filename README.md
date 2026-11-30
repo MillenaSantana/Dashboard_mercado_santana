@@ -178,6 +178,13 @@ Os resultados são provenientes de uma base de dados demonstrativa e possuem fin
 - Data Storytelling.
 - Análise de indicadores comerciais e operacionais.
 
+## 📥 Download do Dashboard
+
+[Baixar Dashboard Power BI (.pbix)](Dashboard/DashBoardMS.pbix?raw=true)
+
+O relatório utiliza uma conexão com MySQL. Para atualizar os dados, é necessário configurar o banco de dados correspondente no ambiente local.
+
+
 ## 🔮 Melhorias futuras
 
 - Validação dos indicadores por meio de consultas SQL.
