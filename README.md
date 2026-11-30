@@ -1,3 +1,4 @@
+<div align="center">
 
 # 📊 Dashboard Mercado Santana
 
@@ -5,6 +6,15 @@
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![DAX](https://img.shields.io/badge/DAX-153E35?style=for-the-badge)
 ![Power Query](https://img.shields.io/badge/Power_Query-28765D?style=for-the-badge)
+
+</div>
+
+## 📥 Download do Dashboard
+
+[Baixar Dashboard Power BI (.pbix)](Dashboard/DashBoardMS.pbix?raw=true)
+
+O relatório utiliza uma conexão com MySQL. Para atualizar os dados, é necessário configurar o banco de dados correspondente no ambiente local.
+
 
 ## 📌 Sobre o projeto
 
@@ -155,15 +165,14 @@ COUNTROWS(
 
 Os resultados são provenientes de uma base de dados demonstrativa e possuem finalidade educacional.
 
-## 🚀 Como executar o projeto
+## 🚀 Como visualizar o projeto
 
-1. Clone ou faça o download deste repositório.
-2. Instale o MySQL Server e o MySQL Workbench.
-3. Execute o script SQL disponível na pasta `database`.
-4. Instale o Power BI Desktop e o conector MySQL necessário.
-5. Abra o arquivo `.pbix` disponível na pasta `dashboard`.
-6. Configure a conexão com o banco de dados local.
-7. Atualize os dados no Power BI.
+1. Instale o Power BI Desktop.
+2. Faça o download do arquivo [DashBoardMS.pbix](Dashboard/DashBoardMS.pbix?raw=true).
+3. Abra o arquivo no Power BI Desktop.
+4. Explore os indicadores, filtros e páginas interativas.
+
+> O relatório utiliza dados demonstrativos importados de um banco de dados MySQL. A conexão com o banco é necessária apenas para a atualização dos dados.
 
 ## 🧠 Conhecimentos desenvolvidos
 
@@ -177,13 +186,6 @@ Os resultados são provenientes de uma base de dados demonstrativa e possuem fin
 - Visualização de dados.
 - Data Storytelling.
 - Análise de indicadores comerciais e operacionais.
-
-## 📥 Download do Dashboard
-
-[Baixar Dashboard Power BI (.pbix)](Dashboard/DashBoardMS.pbix?raw=true)
-
-O relatório utiliza uma conexão com MySQL. Para atualizar os dados, é necessário configurar o banco de dados correspondente no ambiente local.
-
 
 ## 🔮 Melhorias futuras
 
